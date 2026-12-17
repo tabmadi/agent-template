@@ -24,7 +24,7 @@
     };
     # tabflow runs the work of the agents and the owner, per ADR-0800. A new version is a new tag here.
     tabflow = {
-      url = "github:tabmadi/tabflow/v0.1.0";
+      url = "github:tabmadi/tabflow/v0.2.0";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.tabkit.follows = "tabkit";
