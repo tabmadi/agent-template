@@ -17,7 +17,7 @@ When Ready is empty, do not invent work. Propose the next tasks to the owner, an
 2. Run `just check` until it passes.
 3. Commit with a Conventional Commits title only. Do not push.
 4. Prepare each outward action in the mode that [the register of outward actions](reference/outward-actions.md) gives it.
-5. In Confirm mode, show the exact content, target, and command. Wait for a yes.
+5. In Confirm mode, show the content, target, and command. Wait for a yes.
 6. In Handoff mode, write the package as a comment on the issue. File each step of the owner with `tabflow ask <ref> <text> [when]`. Attach each file of 5 MB or less to that Todoist task with `tabflow attach`, and put a larger file in `out/handoff/<issue number>/`.
 
 ## End

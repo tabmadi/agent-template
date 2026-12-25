@@ -1,6 +1,7 @@
 # ADR-0800: Agent workflow
 
 - **Status:** Accepted
+- **Related:** [ADR-0002](0002-tool-adoption.md), [ADR-0102](0102-dependency-updates.md)
 - **Decides:** tabflow runs the work of this repo, every session of an agent follows one guide, and each outward action has a mode in one register.
 
 ## Context
@@ -46,7 +47,7 @@ Every session of an agent follows [the agent session guide](../agent-session.md)
 
 | Mode | What happens |
 | --- | --- |
-| Confirm | The agent shows the exact action, its content, and its target. It acts after the yes of the owner. One yes covers one action |
+| Confirm | The agent shows the action, its content, and its target. It acts after the yes of the owner. One yes covers one action |
 | Handoff | The agent prepares the material on the issue, and files the step of the owner with `tabflow ask`. The owner acts |
 | Owner only | The owner acts. The agent does not prepare the action |
 | Bookkeeping | The agent acts with no approval |
