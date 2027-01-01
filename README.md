@@ -1,6 +1,6 @@
 # Agent Template
 
-A template for a Python repo that coding agents work in, with the owner. It is [python-template](https://github.com/tabmadi/python-template) with the agent layer added: [tabflow](https://github.com/tabmadi/tabflow) in the dev shell, ADR-0800 for the workflow, one session guide, a register of outward actions, and an `AGENTS.md` with fixed sections. The Python toolchain, hooks, CI gate, and documentation convention are the same as python-template.
+A template for a Python repo that coding agents work in, with the owner. It is [python-template](https://github.com/tabmadi/python-template) with the agent layer added: [tabflow](https://github.com/tabmadi/tabflow) in the dev shell, ADR-0800 for the workflow, one session guide, a register of outward actions, and an `AGENTS.md` with fixed sections. The Python toolchain, hooks, quality gate, and documentation convention are the same as python-template.
 
 ## Stack
 
